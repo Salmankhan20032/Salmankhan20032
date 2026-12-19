@@ -1,14 +1,13 @@
 # Salman Khan
 
-**Software Engineer | Founder & CEO, QuivixDigital | Researcher**
+**Software Engineer · Founder & CEO at QuivixDigital · Researcher**  
+Konya, Türkiye
 
-I am a software engineer, researcher, and technology entrepreneur based in Konya, Türkiye, currently pursuing a B.Sc. in Software Engineering at Konya Technical University.
+I’m a software engineer and technology entrepreneur pursuing a B.Sc. in Software Engineering at Konya Technical University. I build software across backend systems, mobile applications, cloud infrastructure, and artificial intelligence.
 
-I specialize in designing, developing, and deploying software systems across backend engineering, mobile development, distributed systems, cloud infrastructure, and artificial intelligence.
+As the founder of **QuivixDigital**, I lead products from architecture and implementation through deployment and production operations. My work includes real-time applications, distributed systems, and AI-powered products.
 
-As the founder of **QuivixDigital**, I oversee the complete engineering lifecycle of software products, from architecture and implementation to deployment, infrastructure management, and production operations.
-
-My work combines practical software engineering with independent research in artificial intelligence, cybersecurity, and intelligent systems.
+My research interests include **artificial intelligence, cybersecurity, industrial IoT, autonomous systems, and distributed computing**. I’m interested in applying machine learning and thoughtful system design to improve software security, reliability, and performance.
 
 ---
 
@@ -20,7 +19,7 @@ My work combines practical software engineering with independent research in art
 | **Organization** | QuivixDigital |
 | **Education** | B.Sc. Software Engineering, Konya Technical University |
 | **Location** | Konya, Türkiye |
-| **Specialization** | Backend Engineering, Distributed Systems, Cloud Infrastructure |
+| **Focus** | Backend Engineering, Distributed Systems, Cloud Infrastructure |
 | **Research** | Artificial Intelligence, Cybersecurity, Industrial IoT |
 
 ---
@@ -40,9 +39,7 @@ My work combines practical software engineering with independent research in art
 
 ## Research
 
-My research interests focus on artificial intelligence, cybersecurity, industrial IoT, intelligent autonomous systems, and distributed computing.
-
-I explore the application of machine learning and intelligent architectures to improve system security, reliability, and performance.
+My research interests span artificial intelligence, cybersecurity, industrial IoT, intelligent autonomous systems, and distributed computing. I explore how machine learning and intelligent architectures can improve the security, reliability, and performance of software systems.
 
 ---
 
