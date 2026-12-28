@@ -1,108 +1,139 @@
-# Salman Khan
+<div align="center">
 
-**Software Engineer · Founder & CEO at QuivixDigital · Researcher**  
-Konya, Türkiye
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Mohammad%20Salman%20Khan&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=Founder%20%26%20CEO%20at%20QuivixDigital%20%C2%B7%20Software%20Engineer%20%C2%B7%20Researcher&descAlignY=58" width="100%" alt="Mohammad Salman Khan, Founder & CEO at QuivixDigital" />
 
-I’m a software engineer and technology entrepreneur pursuing a B.Sc. in Software Engineering at Konya Technical University. I build software across backend systems, mobile applications, cloud infrastructure, and artificial intelligence.
+[![Website](https://img.shields.io/badge/quivixdigital.com-0f2027?style=for-the-badge&logo=googlechrome&logoColor=white)](https://quivixdigital.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/salmankhan2003)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:salmankhan@quivixdigital.com)
+[![Careers](https://img.shields.io/badge/Careers-2c5364?style=for-the-badge)](https://careers.quivixdigital.com)
 
-As the founder of **QuivixDigital**, I lead products from architecture and implementation through deployment and production operations. My work includes real-time applications, distributed systems, and AI-powered products.
+**6,500+ users and downloads** &nbsp;·&nbsp; **2× national hackathon winner** &nbsp;·&nbsp; **GSMRA 2024 keynote speaker**
 
-My research interests include **artificial intelligence, cybersecurity, industrial IoT, autonomous systems, and distributed computing**. I’m interested in applying machine learning and thoughtful system design to improve software security, reliability, and performance.
+</div>
+
+```yaml
+now:      Building products at QuivixDigital
+studying: B.Sc. Software Engineering, Konya Technical University
+based_in: Konya, Türkiye
+into:     [distributed systems, real-time media, AI agents, cybersecurity]
+```
 
 ---
 
-## About Me
+## 🚀 Flagship Projects
 
-| | |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💬 Ziro
+**HD video calls, chats and social**
+
+A production communication platform with secure messaging, voice and video calling, and distributed real-time media delivery.
+
+`6,500+ users` `WebRTC` `Real-time`
+
+</td>
+<td width="50%" valign="top">
+
+### 📞 AI Voice Agents
+**Call center automation**
+
+AI voice automation integrated with VICIdial and live telephony workflows.
+
+`Serving 2 call centers` `VICIdial` `Speech AI`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔁 Loop
+**Social and threads for iOS**
+
+Microblogging, threaded conversations, real-time DMs and **@dash**, a built-in AI assistant.
+
+`iOS` `Social` `AI assistant`
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ SENTINEL
+**Industrial IoT cybersecurity**
+
+Adaptive threat assessment, deception-based security and cryptographic command authorization.
+
+`Published research` `IIoT` `Security`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎯 SkillX
+**AI career development**
+
+Personalized learning, professional profiles and opportunity discovery.
+
+`🏆 1st place, Türkiye Developers Hackathon 2026`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 UniGo
+**Student services and EdTech** (co-developed)
+
+Academic resources, student services and AI-assisted educational support in one place.
+
+`🏆 1st place, Türkiye Developers Hackathon 2025`
+
+</td>
+</tr>
+</table>
+
+> 🔒 Most major repositories are private. Architecture demos, sanitized code samples and walkthroughs may be shared on request.
+
+---
+
+## 🧰 Toolbox
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=go,py,java,kotlin,cs,dotnet,js,ts,swift,django&perline=10" alt="Go, Python, Java, Kotlin, C#, .NET, JavaScript, TypeScript, Swift, Django" />
+
+<img src="https://skillicons.dev/icons?i=react,flutter,androidstudio,unity,postgres,redis,rabbitmq,docker,kubernetes,linux&perline=10" alt="React, Flutter, Android, Unity, PostgreSQL, Redis, RabbitMQ, Docker, Kubernetes, Linux" />
+
+<img src="https://skillicons.dev/icons?i=azure,cloudflare,githubactions,git,pytorch&perline=10" alt="Azure, Cloudflare, GitHub Actions, Git, PyTorch" />
+
+</div>
+
+| Layer | What I work with |
 |---|---|
-| **Role** | Software Engineer · Founder & CEO |
-| **Organization** | QuivixDigital |
-| **Education** | B.Sc. Software Engineering, Konya Technical University |
-| **Location** | Konya, Türkiye |
-| **Focus** | Backend Engineering, Distributed Systems, Cloud Infrastructure |
-| **Research** | Artificial Intelligence, Cybersecurity, Industrial IoT |
+| **Backend** | ASP.NET Core, EF Core, Django, Go, REST, WebSockets, WebRTC, microservices |
+| **AI** | LLM systems, RAG, vector databases, Semantic Kernel, computer vision |
+| **Cloud** | Azure, Oracle Cloud, Docker, Kubernetes, CI/CD, OpenTelemetry |
+| **Quality** | Clean Architecture, SOLID, xUnit, integration testing |
 
 ---
 
-## Engineering Experience
+## 📚 Research
 
-| Area | Expertise |
-|---|---|
-| **Backend & Systems** | REST APIs, Microservices, Distributed Architecture, Real-Time Systems |
-| **Mobile Development** | Native Android, Flutter, WebRTC, Application Architecture |
-| **Cloud & DevOps** | Cloud Deployment, Containerization, CI/CD, Infrastructure Management |
-| **AI & Machine Learning** | LLM Integration, AI Agents, Speech Recognition, Model Inference |
-| **Security & Networking** | Authentication, Network Protocols, API Security, Anomaly Detection |
-| **Game Development** | Unity, C#, Mobile Game Development |
+| Year | Publication |
+|:---:|---|
+| 2026 | **SENTINEL:** Evasion-Aware Trust Scoring, Deception, and Cryptographic Write Authorization for Industrial IoT |
+| 2025 | Enhancing Cardiovascular Health Through Machine Learning |
+| 2024 | The Art of Seeing: A Computer Vision Journey into Object Detection |
 
----
-
-## Research
-
-My research interests span artificial intelligence, cybersecurity, industrial IoT, intelligent autonomous systems, and distributed computing. I explore how machine learning and intelligent architectures can improve the security, reliability, and performance of software systems.
+🎤 **Keynote:** Global Summit on Mechatronics, Robotics and Automation, Rome, December 2024
 
 ---
 
-## Languages & Technologies
+<div align="center">
 
-**Programming Languages**
+🌍 English · Pashto · Urdu · Turkish · German · Arabic (elementary)
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+**Open to conversations about engineering, research and collaboration.**
 
-**Backend & Frontend**
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0f2027,50:203a43,100:2c5364" width="100%" alt="" />
 
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Django REST](https://img.shields.io/badge/Django_REST-A30000?style=flat-square)
-![Go Fiber](https://img.shields.io/badge/Go_Fiber-00ADD8?style=flat-square&logo=go&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-
-**Mobile & Game Development**
-
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-
-**Cloud & DevOps**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-**AI & Machine Learning**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-555555?style=flat-square)
-![AI Agents](https://img.shields.io/badge/AI_Agents-555555?style=flat-square)
-![llama.cpp](https://img.shields.io/badge/llama.cpp-555555?style=flat-square)
-
-**Networking & Security**
-
-WebRTC · WebSockets · TCP/IP · STUN/TURN · MTProto · OAuth 2.0 · OpenID Connect · JWT · mTLS
-
----
-
-## Contact
-
-[GitHub](https://github.com/Salmankhan20032) · **QuivixDigital** · Konya, Türkiye
+</div>
