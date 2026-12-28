@@ -104,7 +104,3 @@
 | `2024` | `Paper` | The Art of Seeing: A Computer Vision Journey into Object Detection |
 
 ---
-
-<div align="center">
-  <sub>English · Pashto · Urdu · Turkish · German · Arabic (elementary)</sub>
-</div>
