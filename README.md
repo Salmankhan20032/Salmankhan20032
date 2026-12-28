@@ -1,178 +1,110 @@
 <div align="center">
 
-<!-- HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0b132b,50:1c2541,100:2c5364&text=Mohammad%20Salman%20Khan&fontColor=ffffff&fontSize=44&fontAlignY=35&animation=fadeIn&desc=Founder%20%26%20CEO%20at%20QuivixDigital%20%C2%B7%20Software%20Engineer%20%C2%B7%20Researcher&descSize=16&descAlignY=56" width="100%" alt="Mohammad Salman Khan — Founder & CEO at QuivixDigital" />
+<h1>Mohammad Salman Khan</h1>
 
-<!-- SOCIAL & ACTION BUTTONS -->
+**Founder & CEO at [QuivixDigital](https://quivixdigital.com/) · Software Engineer · Researcher**  
+<sub>B.Sc. Software Engineering, Konya Technical University · Konya, Türkiye · Distributed Systems · Real-Time Media · AI Agents · Cybersecurity</sub>
+
 <p>
-  <a href="https://quivixdigital.com/">
-    <img src="https://img.shields.io/badge/Website-quivixdigital.com-0f2027?style=for-the-badge&logo=safari&logoColor=ffffff" alt="Website" />
-  </a>
-  <a href="https://linkedin.com/in/salmankhan2003">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn" />
-  </a>
-  <a href="mailto:salmankhan@quivixdigital.com">
-    <img src="https://img.shields.io/badge/Email-Contact-203a43?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email" />
-  </a>
-  <a href="https://careers.quivixdigital.com/">
-    <img src="https://img.shields.io/badge/Careers-We're%20Hiring-2c5364?style=for-the-badge&logo=sparkles&logoColor=ffffff" alt="Careers" />
-  </a>
+  <a href="https://quivixdigital.com/"><img src="https://img.shields.io/badge/quivixdigital.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff" alt="Website" /></a>
+  <a href="https://linkedin.com/in/salmankhan2003"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:salmankhan@quivixdigital.com"><img src="https://img.shields.io/badge/Email-1f2937?style=for-the-badge&logo=gmail&logoColor=ea4335" alt="Email" /></a>
+  <a href="https://careers.quivixdigital.com/"><img src="https://img.shields.io/badge/Careers-238636?style=for-the-badge" alt="Careers" /></a>
 </p>
 
-<!-- IMPACT HIGHLIGHTS -->
 <p>
-  <img src="https://img.shields.io/badge/6%2C500%2B-Users%20%26%20Downloads-1c2541?style=flat-square&labelColor=0b132b" alt="6,500+ Users and Downloads" />
-  <img src="https://img.shields.io/badge/2%C3%97-National%20Hackathon%20Winner-1c2541?style=flat-square&labelColor=0b132b" alt="2x National Hackathon Winner" />
-  <img src="https://img.shields.io/badge/GSMRA%202024-Keynote%20Speaker-1c2541?style=flat-square&labelColor=0b132b" alt="GSMRA 2024 Keynote Speaker" />
+  <img src="https://img.shields.io/badge/6%2C500%2B-Users%20%26%20Downloads-161b22?style=flat-square&labelColor=0d1117" alt="6,500+ Users and Downloads" />
+  <img src="https://img.shields.io/badge/2%C3%97-National%20Hackathon%20Winner-161b22?style=flat-square&labelColor=0d1117" alt="2x National Hackathon Winner" />
+  <img src="https://img.shields.io/badge/GSMRA%202024-Keynote%20Speaker-161b22?style=flat-square&labelColor=0d1117" alt="GSMRA 2024 Keynote Speaker" />
 </p>
 
 </div>
 
 ---
 
-### `whoami`
-
-```yaml
-now:       Building products at QuivixDigital
-studying:  B.Sc. Software Engineering, Konya Technical University
-based_in:  Konya, Türkiye
-into:
-  - distributed systems
-  - real-time media
-  - AI agents
-  - cybersecurity
-```
-
----
-
-### 🚀 Flagship Projects
+### Flagship Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💬 Ziro</h3>
-      <sub><b>HD video calls, chats &amp; social</b></sub>
-      <br /><br />
-      A production communication platform with secure messaging, voice and video calling, and distributed real-time media delivery.
-      <br /><br />
-      <kbd>6,500+ users</kbd> <kbd>WebRTC</kbd> <kbd>Real-time</kbd>
+      <b>Ziro</b> · <sub>HD video calls, chats &amp; social</sub><br />
+      Production communication platform with secure messaging, voice/video calling, and distributed real-time media delivery.<br /><br />
+      <img src="https://img.shields.io/badge/6%2C500%2B_Users-1f6feb?style=flat-square" alt="6,500+ Users" />
+      <img src="https://img.shields.io/badge/WebRTC-161b22?style=flat-square&logo=webrtc&logoColor=ffffff" alt="WebRTC" />
+      <img src="https://img.shields.io/badge/Real--Time-161b22?style=flat-square" alt="Real-Time" />
     </td>
     <td width="50%" valign="top">
-      <h3>📞 AI Voice Agents</h3>
-      <sub><b>Call center automation</b></sub>
-      <br /><br />
-      AI voice automation integrated with VICIdial and live telephony workflows for production call center operations.
-      <br /><br />
-      <kbd>Serving 2 call centers</kbd> <kbd>VICIdial</kbd> <kbd>Speech AI</kbd>
+      <b>AI Voice Agents</b> · <sub>Call center automation</sub><br />
+      AI voice automation integrated with VICIdial and live telephony workflows.<br /><br />
+      <img src="https://img.shields.io/badge/2_Call_Centers-238636?style=flat-square" alt="Serving 2 Call Centers" />
+      <img src="https://img.shields.io/badge/VICIdial-161b22?style=flat-square" alt="VICIdial" />
+      <img src="https://img.shields.io/badge/Speech_AI-161b22?style=flat-square" alt="Speech AI" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔁 Loop</h3>
-      <sub><b>Social &amp; threads for iOS</b></sub>
-      <br /><br />
-      Microblogging, threaded conversations, real-time DMs, and <code>@dash</code> — a built-in AI assistant.
-      <br /><br />
-      <kbd>iOS</kbd> <kbd>Social</kbd> <kbd>AI Assistant</kbd>
+      <b>Loop</b> · <sub>Social &amp; threads for iOS</sub><br />
+      Microblogging, threaded conversations, real-time DMs, and <code>@dash</code> built-in AI assistant.<br /><br />
+      <img src="https://img.shields.io/badge/iOS-161b22?style=flat-square&logo=apple&logoColor=ffffff" alt="iOS" />
+      <img src="https://img.shields.io/badge/Swift-161b22?style=flat-square&logo=swift&logoColor=F05138" alt="Swift" />
+      <img src="https://img.shields.io/badge/AI_Assistant-161b22?style=flat-square" alt="AI Assistant" />
     </td>
     <td width="50%" valign="top">
-      <h3>🛡️ SENTINEL</h3>
-      <sub><b>Industrial IoT cybersecurity</b></sub>
-      <br /><br />
-      Adaptive threat assessment, deception-based security, and cryptographic command authorization for Industrial IoT.
-      <br /><br />
-      <kbd>Published Research</kbd> <kbd>IIoT</kbd> <kbd>Security</kbd>
+      <b>SENTINEL</b> · <sub>Industrial IoT cybersecurity</sub><br />
+      Adaptive threat assessment, deception-based security, and cryptographic command authorization.<br /><br />
+      <img src="https://img.shields.io/badge/Published_Research-8957e5?style=flat-square" alt="Published Research" />
+      <img src="https://img.shields.io/badge/IIoT-161b22?style=flat-square" alt="IIoT" />
+      <img src="https://img.shields.io/badge/Security-161b22?style=flat-square" alt="Security" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎯 SkillX</h3>
-      <sub><b>AI career development</b></sub>
-      <br /><br />
-      Personalized learning paths, professional profiles, and AI-powered opportunity discovery.
-      <br /><br />
-      <img src="https://img.shields.io/badge/%F0%9F%8F%86_1st_Place-T%C3%BCrkiye_Developers_Hackathon_2026-b8860b?style=flat-square&labelColor=1c2541" alt="1st Place Türkiye Developers Hackathon 2026" />
+      <b>SkillX</b> · <sub>AI career development</sub><br />
+      Personalized learning, professional profiles, and opportunity discovery.<br /><br />
+      <img src="https://img.shields.io/badge/1st_Place-T%C3%BCrkiye_Developers_Hackathon_2026-b8860b?style=flat-square&labelColor=161b22" alt="1st Place Türkiye Developers Hackathon 2026" />
     </td>
     <td width="50%" valign="top">
-      <h3>🎓 UniGo</h3>
-      <sub><b>Student services &amp; EdTech (co-developed)</b></sub>
-      <br /><br />
-      Academic resources, student services, and AI-assisted educational support unified in one platform.
-      <br /><br />
-      <img src="https://img.shields.io/badge/%F0%9F%8F%86_1st_Place-T%C3%BCrkiye_Developers_Hackathon_2025-b8860b?style=flat-square&labelColor=1c2541" alt="1st Place Türkiye Developers Hackathon 2025" />
+      <b>UniGo</b> · <sub>Student services &amp; EdTech (co-developed)</sub><br />
+      Academic resources, student services, and AI-assisted educational support in one place.<br /><br />
+      <img src="https://img.shields.io/badge/1st_Place-T%C3%BCrkiye_Developers_Hackathon_2025-b8860b?style=flat-square&labelColor=161b22" alt="1st Place Türkiye Developers Hackathon 2025" />
     </td>
   </tr>
 </table>
 
-> [!NOTE]
-> 🔒 **Private Repositories:** Most major repositories are private. Architecture demos, sanitized code samples, and walkthroughs may be shared on request.
+<sub>Most major repositories are private — architecture demos, sanitized code samples, and walkthroughs available on request.</sub>
 
 ---
 
-### 🧰 Toolbox
+### Tech Stack
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,py,java,kotlin,cs,dotnet,js,ts,swift&perline=9&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go,py,java,kotlin,cs,dotnet,js,ts,swift&perline=9&theme=light" />
-  <img src="https://skillicons.dev/icons?i=go,py,java,kotlin,cs,dotnet,js,ts,swift&perline=9" alt="Go, Python, Java, Kotlin, C#, .NET, JavaScript, TypeScript, Swift" />
-</picture>
-<br />
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=django,react,flutter,androidstudio,unity,postgres,redis,rabbitmq&perline=8&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=django,react,flutter,androidstudio,unity,postgres,redis,rabbitmq&perline=8&theme=light" />
-  <img src="https://skillicons.dev/icons?i=django,react,flutter,androidstudio,unity,postgres,redis,rabbitmq&perline=8" alt="Django, React, Flutter, Android Studio, Unity, PostgreSQL, Redis, RabbitMQ" />
-</picture>
-<br />
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,kubernetes,linux,azure,cloudflare,githubactions,git,pytorch&perline=8&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,kubernetes,linux,azure,cloudflare,githubactions,git,pytorch&perline=8&theme=light" />
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,azure,cloudflare,githubactions,git,pytorch&perline=8" alt="Docker, Kubernetes, Linux, Azure, Cloudflare, GitHub Actions, Git, PyTorch" />
-</picture>
-
+  <img src="https://skillicons.dev/icons?i=go,py,java,kotlin,cs,dotnet,js,ts,swift,django,react,flutter,androidstudio&perline=13" alt="Go, Python, Java, Kotlin, C#, .NET, JavaScript, TypeScript, Swift, Django, React, Flutter, Android Studio" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=unity,postgres,redis,rabbitmq,docker,kubernetes,linux,azure,cloudflare,githubactions,git,pytorch&perline=12" alt="Unity, PostgreSQL, Redis, RabbitMQ, Docker, Kubernetes, Linux, Azure, Cloudflare, GitHub Actions, Git, PyTorch" />
 </div>
 
 <br />
 
-| Layer | Technologies & Practices |
+| Layer | Stack |
 | :--- | :--- |
-| **Backend** | `ASP.NET Core` · `EF Core` · `Django` · `Go` · `REST` · `WebSockets` · `WebRTC` · `Microservices` |
-| **AI** | `LLM Systems` · `RAG` · `Vector Databases` · `Semantic Kernel` · `Computer Vision` |
-| **Cloud** | `Azure` · `Oracle Cloud` · `Docker` · `Kubernetes` · `CI/CD` · `OpenTelemetry` |
-| **Quality** | `Clean Architecture` · `SOLID` · `xUnit` · `Integration Testing` |
+| **Backend** | ![.NET](https://img.shields.io/badge/ASP.NET_Core-161b22?style=flat-square&logo=dotnet&logoColor=512BD4) ![EF Core](https://img.shields.io/badge/EF_Core-161b22?style=flat-square&logo=dotnet&logoColor=512BD4) ![Django](https://img.shields.io/badge/Django-161b22?style=flat-square&logo=django&logoColor=092E20) ![Go](https://img.shields.io/badge/Go-161b22?style=flat-square&logo=go&logoColor=00ADD8) ![WebRTC](https://img.shields.io/badge/WebRTC-161b22?style=flat-square&logo=webrtc&logoColor=ffffff) ![WebSockets](https://img.shields.io/badge/WebSockets-161b22?style=flat-square&logo=socketdotio&logoColor=ffffff) ![REST](https://img.shields.io/badge/REST-161b22?style=flat-square) ![Microservices](https://img.shields.io/badge/Microservices-161b22?style=flat-square) |
+| **AI & ML** | ![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![OpenCV](https://img.shields.io/badge/Computer_Vision-161b22?style=flat-square&logo=opencv&logoColor=5C3EE8) ![LLMs](https://img.shields.io/badge/LLM_Systems-161b22?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-161b22?style=flat-square) ![Vector DBs](https://img.shields.io/badge/Vector_DBs-161b22?style=flat-square) ![Semantic Kernel](https://img.shields.io/badge/Semantic_Kernel-161b22?style=flat-square) |
+| **Cloud & Infra** | ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED) ![Kubernetes](https://img.shields.io/badge/Kubernetes-161b22?style=flat-square&logo=kubernetes&logoColor=326CE5) ![Cloudflare](https://img.shields.io/badge/Cloudflare-161b22?style=flat-square&logo=cloudflare&logoColor=F38020) ![GitHub Actions](https://img.shields.io/badge/CI%2FCD-161b22?style=flat-square&logo=githubactions&logoColor=2088FF) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-161b22?style=flat-square&logo=opentelemetry&logoColor=ffffff) ![Azure](https://img.shields.io/badge/Azure-161b22?style=flat-square) ![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-161b22?style=flat-square) |
+| **Data & Quality** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1) ![Redis](https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=DC382D) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-161b22?style=flat-square&logo=rabbitmq&logoColor=FF6600) ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-161b22?style=flat-square) ![SOLID](https://img.shields.io/badge/SOLID-161b22?style=flat-square) ![xUnit](https://img.shields.io/badge/xUnit-161b22?style=flat-square) |
 
 ---
 
-### 📚 Research & Speaking
+### Research & Speaking
 
-| Year | Publication |
-| :---: | :--- |
-| `2026` | **SENTINEL:** Evasion-Aware Trust Scoring, Deception, and Cryptographic Write Authorization for Industrial IoT |
-| `2025` | Enhancing Cardiovascular Health Through Machine Learning |
-| `2024` | The Art of Seeing: A Computer Vision Journey into Object Detection |
-
-> [!TIP]
-> 🎤 **Keynote Speaker:** *Global Summit on Mechatronics, Robotics and Automation (GSMRA)* — Rome, December 2024
+| Year | Type | Title |
+| :---: | :---: | :--- |
+| `2026` | `Paper` | **SENTINEL:** Evasion-Aware Trust Scoring, Deception, and Cryptographic Write Authorization for Industrial IoT |
+| `2025` | `Paper` | Enhancing Cardiovascular Health Through Machine Learning |
+| `2024` | `Keynote` | Global Summit on Mechatronics, Robotics and Automation (GSMRA) — Rome, December 2024 |
+| `2024` | `Paper` | The Art of Seeing: A Computer Vision Journey into Object Detection |
 
 ---
 
 <div align="center">
-
-<p>
-  🌍&nbsp;
-  <kbd>English</kbd>
-  <kbd>Pashto</kbd>
-  <kbd>Urdu</kbd>
-  <kbd>Turkish</kbd>
-  <kbd>German</kbd>
-  <kbd>Arabic (elementary)</kbd>
-</p>
-
-<sub><i>Open to conversations about engineering, research, and collaboration.</i></sub>
-
-<br /><br />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0b132b,50:1c2541,100:2c5364" width="100%" alt="" />
-
+  <sub>English · Pashto · Urdu · Turkish · German · Arabic (elementary)</sub>
 </div>
